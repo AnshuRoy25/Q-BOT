@@ -75,6 +75,4 @@ To create the next generation of robotics technology that bridges the gap betwee
 
 We are actively developing our own robotics software framework built on quantum-integrated principles. Our focus is on enhancing the efficiency of classical robotic systems while preparing them for the quantum future.
 
----
 
-Would you like me to make this README include sections like **Installation**, **Architecture Diagram**, or **Roadmap** for GitHub readiness?
